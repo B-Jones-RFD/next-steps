@@ -15,7 +15,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@b-jones-rfd/func-help": "1.0.1",
@@ -29,7 +31,9 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.2",
+    "eslint-config-prettier": "10.2.0",
     "fast-check": "^4.11.0",
+    "prettier": "3.10.3",
     "typescript": "^5",
     "vitest": "5.1.2"
   }

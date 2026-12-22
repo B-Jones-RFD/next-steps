@@ -2,7 +2,9 @@
  * Mistakes over() turns into compile errors. Each line marked @ts-expect-error must fail to
  * type-check; if one starts compiling, tsc reports the unused directive. Nothing here is run.
  *
- *   pnpm exec tsc -p test/types
+ * The root tsconfig includes this file, so a project-wide check covers it:
+ *
+ *   pnpm exec tsc
  */
 import { AsyncIO, Either, IO } from "@b-jones-rfd/func-help";
 import { EitherT } from "../../src/fp/either-t.js";
