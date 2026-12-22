@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
-import "./styles/base.css";
-import "./styles/theme-card.css";
+import type { Metadata } from 'next'
+import './styles/base.css'
+import './styles/theme-card.css'
 
 export const metadata: Metadata = {
-  title: "Todos",
-};
+  title: 'Todos',
+}
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en">
       <body>{children}</body>
     </html>
-  );
+  )
 }

@@ -23,9 +23,9 @@
   --ok: #1f7a3d;
   --focus: var(--accent);
 
-  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-display: var(--font-body);
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
   --radius: 6px;
   --radius-sm: 4px;
@@ -135,9 +135,9 @@ button.icon.delete:hover:not(:disabled) {
   border-color: var(--danger);
 }
 
-input[type="text"],
-input[type="search"],
-input[type="date"],
+input[type='text'],
+input[type='search'],
+input[type='date'],
 input:not([type]),
 select {
   background: var(--surface);
@@ -147,7 +147,7 @@ select {
   min-width: 0;
 }
 
-input[type="checkbox"] {
+input[type='checkbox'] {
   accent-color: var(--accent);
   width: 1.1rem;
   height: 1.1rem;
@@ -159,7 +159,7 @@ input[type="checkbox"] {
   outline-offset: 2px;
 }
 
-[aria-invalid="true"] {
+[aria-invalid='true'] {
   border-color: var(--danger) !important;
 }
 
@@ -270,7 +270,7 @@ input[type="checkbox"] {
   color: var(--text);
 }
 
-.filters a[aria-current="page"] {
+.filters a[aria-current='page'] {
   color: var(--text);
   border-color: var(--border);
   background: var(--surface);
@@ -357,12 +357,12 @@ input[type="checkbox"] {
   line-height: 1.5;
 }
 
-.todo[data-priority="high"] .badge.priority {
+.todo[data-priority='high'] .badge.priority {
   color: var(--danger);
   border-color: currentColor;
 }
 
-.todo[data-priority="low"] .badge.priority {
+.todo[data-priority='low'] .badge.priority {
   opacity: 0.7;
 }
 
@@ -447,8 +447,8 @@ input[type="checkbox"] {
   .edit-form {
     grid-template-columns: 1fr 1fr;
   }
-  .add-form input[name="title"],
-  .edit-form input[name="title"],
+  .add-form input[name='title'],
+  .edit-form input[name='title'],
   .add-form button {
     grid-column: 1 / -1;
   }

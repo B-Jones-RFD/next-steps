@@ -1,13 +1,13 @@
-"use client";
-import { useActionState, useState } from "react";
-import { PRIORITIES } from "../../domain/todo.js";
-import { addAction } from "../actions.js";
-import type { ActionError, FormValues } from "../result.js";
-import { checkPatch } from "../validate.js";
-import { ErrorView } from "./errors.js";
+'use client'
+import { useActionState, useState } from 'react'
+import { PRIORITIES } from '../../domain/todo.js'
+import { addAction } from '../actions.js'
+import type { ActionError, FormValues } from '../result.js'
+import { checkPatch } from '../validate.js'
+import { ErrorView } from './errors.js'
 
-const EMPTY: FormValues = { title: "", due: "", priority: "normal" };
-const LABELS = { low: "Low", normal: "Normal", high: "High" } as const;
+const EMPTY: FormValues = { title: '', due: '', priority: 'normal' }
+const LABELS = { low: 'Low', normal: 'Normal', high: 'High' } as const
 
 /**
  * Checks the form in the browser on submit, and again on each change while something is wrong, so
@@ -17,23 +17,23 @@ const LABELS = { low: "Low", normal: "Normal", high: "High" } as const;
  * React resets the form to its default values after every action: empty, or what was typed.
  */
 export const AddForm = () => {
-  const [result, action] = useActionState(addAction, null);
-  const [invalid, setInvalid] = useState<ActionError | null>(null);
-  const failed = result !== null && !result.ok ? result : null;
-  const values = failed?.values ?? EMPTY;
-  const error = invalid ?? failed?.error;
+  const [result, action] = useActionState(addAction, null)
+  const [invalid, setInvalid] = useState<ActionError | null>(null)
+  const failed = result !== null && !result.ok ? result : null
+  const values = failed?.values ?? EMPTY
+  const error = invalid ?? failed?.error
   return (
     <div className="add-form-wrap">
       <form
         className="add-form"
         action={action}
         onSubmit={(e) => {
-          const found = checkPatch(new FormData(e.currentTarget));
-          setInvalid(found);
-          if (found) e.preventDefault(); // which also stops the action
+          const found = checkPatch(new FormData(e.currentTarget))
+          setInvalid(found)
+          if (found) e.preventDefault() // which also stops the action
         }}
         onChange={(e) => {
-          if (invalid) setInvalid(checkPatch(new FormData(e.currentTarget)));
+          if (invalid) setInvalid(checkPatch(new FormData(e.currentTarget)))
         }}
       >
         <label className="visually-hidden" htmlFor="new-title">
@@ -72,5 +72,5 @@ export const AddForm = () => {
         {error && <ErrorView error={error} />}
       </div>
     </div>
-  );
-};
+  )
+}

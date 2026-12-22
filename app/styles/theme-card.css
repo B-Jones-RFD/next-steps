@@ -16,7 +16,7 @@
   --danger: #c62f3d;
   --focus: #6366f1;
 
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-display: var(--font-body);
 
   --radius: 14px;
@@ -78,15 +78,15 @@
   padding: 0.25rem 0.85rem;
 }
 
-.filters a[aria-current="page"] {
+.filters a[aria-current='page'] {
   background: var(--surface);
   border-color: var(--border);
   box-shadow: 0 1px 2px rgb(16 24 40 / 8%);
 }
 
 button,
-input[type="search"],
-input[type="date"],
+input[type='search'],
+input[type='date'],
 input:not([type]),
 select {
   border-radius: var(--radius-sm);
@@ -102,12 +102,12 @@ button.primary {
   font-weight: 500;
 }
 
-.todo[data-priority="high"] .badge.priority {
+.todo[data-priority='high'] .badge.priority {
   background: color-mix(in srgb, var(--danger) 12%, transparent);
   border-color: transparent;
 }
 
-input[type="checkbox"] {
+input[type='checkbox'] {
   width: 1.2rem;
   height: 1.2rem;
   border-radius: 50%;

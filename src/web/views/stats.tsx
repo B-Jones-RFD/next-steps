@@ -1,11 +1,11 @@
-import type { Stats } from "../../domain/stats.js";
+import type { Stats } from '../../domain/stats.js'
 
 const Stat = ({ value, label }: { value: string | number; label: string }) => (
   <li className="stat">
     <span className="stat-value">{value}</span>
     <span className="stat-label">{label}</span>
   </li>
-);
+)
 
 /** The progress panel. */
 export const StatsPanel = ({ stats }: { stats: Stats }) => (
@@ -28,4 +28,4 @@ export const StatsPanel = ({ stats }: { stats: Stats }) => (
       <span style={{ width: `${stats.percent}%` }} />
     </div>
   </section>
-);
+)
